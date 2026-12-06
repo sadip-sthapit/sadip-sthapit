@@ -1,16 +1,71 @@
-## Hi there 👋
+# Hi there, I'm Sadip Sthapit 👋
 
-<!--
-**sadip-sthapit/sadip-sthapit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+I am a Cybersecurity undergraduate student at DePaul University in Chicago, Illinois.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about cybersecurity, cloud networking, penetration testing, and DevSecOps. I enjoy hands-on learning, building virtual labs, and exploring security tools and technologies.
+
+## 🎓 Education
+
+- DePaul University
+- Bachelor of Science in Cybersecurity (In Progress)
+
+## 🛠️ Technical Skills and Tools
+
+### Cybersecurity
+- Penetration Testing
+- Vulnerability Assessment
+- Network Security
+- Static Application Security Testing (SAST)
+- Digital Security Fundamentals
+
+### Security Tools
+- Nmap
+- Wireshark
+- Metasploit Framework
+- Nessus
+- Burp Suite
+- John the Ripper
+- Hydra
+
+### Operating Systems and Technologies
+- Kali Linux
+- Windows
+- VirtualBox
+- Docker
+- TCP/IP and Networking
+- Git and GitHub (Learning)
+
+## 🌱 Currently Learning
+
+- Cloud Security and Networking
+- DevSecOps
+- Dynamic Application Security Testing (DAST)
+- Web Application Firewall (WAF)
+- Security Automation
+- SIEM and Security Monitoring
+- GitHub Actions
+
+## 📂 Portfolio Focus
+
+- Cybersecurity Home Lab
+- Network Security Projects
+- Vulnerability Assessment
+- Docker-based Security Tools
+- Cloud Security Projects
+- Security Documentation
+
+## 🎯 Career Objective
+
+My goal is to build a career in cybersecurity and cloud security while continuously developing my technical skills through hands-on projects and professional experience.
+
+## 📫 Connect With Me
+
+- GitHub: [sadip-sthapit](https://github.com/sadip-sthapit)
+- Location: Chicago, Illinois, USA
+
+---
+
+**Always learning. Always improving. Always securing.**
+
