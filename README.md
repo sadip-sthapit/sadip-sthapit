@@ -35,7 +35,7 @@ I am passionate about cybersecurity, cloud networking, penetration testing, and 
 - VirtualBox
 - Docker
 - TCP/IP and Networking
-- Git and GitHub (Learning)
+- Git and GitHub (Version Control and SSH Authentication)
 
 ## 🌱 Currently Learning
 
